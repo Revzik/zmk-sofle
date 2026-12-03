@@ -79,8 +79,8 @@ layers:
   - {t: '9', s: (}
   - {t: '0', s: )}
   - {t: DVORAK, h: toggle}
-  - $$mdi:apple-keyboard-caps$$
-  - $$mdi:apple-keyboard-option$$
+  - $$mdi:keyboard-tab$$
+  - {t: '''', s: '"'}
   - Q
   - W
   - E
@@ -93,7 +93,7 @@ layers:
   - O
   - P
   - {t: '`', s: '~'}
-  - $$mdi:apple-keyboard-shift$$
+  - $$mdi:apple-keyboard-control$$
   - A
   - S
   - D
@@ -106,7 +106,7 @@ layers:
   - L
   - {t: /, s: '?'}
   - $$mdi:backspace-reverse-outline$$
-  - $$mdi:apple-keyboard-control$$
+  - {t: ;, s: ':'}
   - Z
   - X
   - C
@@ -121,13 +121,13 @@ layers:
   - $$mdi:volume-off$$
   - {t: '[', s: '{'}
   - {t: ']', s: '}'}
-  - NAV
-  - $$mdi:keyboard-tab$$
+  - $$mdi:apple-keyboard-option$$
+  - $$mdi:apple-keyboard-shift$$
   - $$mdi:keyboard-space$$
   - {t: '$$mdi:keyboard-return$$', type: enter}
   - {t: '$$mdi:keyboard-return$$', type: enter}
-  - {t: ;, s: ':'}
-  - {t: '''', s: '"'}
+  - $$mdi:apple-keyboard-caps$$
+  - NAV
   - {t: '-', s: _}
   - {t: '=', s: +}
   NAV:
@@ -186,7 +186,7 @@ layers:
   - $$mdi:play-pause$$
   - $$mdi:apple-keyboard-control$$
   - $$mdi:apple-keyboard-shift$$
-  - {type: held alternate}
+  - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
   - {t: '$$mdi:transfer$$', type: trans}
   - $$mdi:mouse-left-click-outline$$
